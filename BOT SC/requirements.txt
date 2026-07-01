@@ -1,0 +1,7 @@
+discord.py
+supabase
+python-dotenv
+asyncio
+# Optionnel : mode MAIL_DISPLAY_MODE=image (rendu PNG du HTML des mails).
+# Nécessite aussi le binaire système wkhtmltoimage : sudo apt install wkhtmltopdf
+imgkit
